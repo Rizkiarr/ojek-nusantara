@@ -1,10 +1,23 @@
 # OJEK NUSANTARA — 6 Pesanan, 5 Distrik, 8 Landmark
 
-![OJEK NUSANTARA](screenshots/1-cover.jpg)
+[![make.fun · best-open-world-game-20261224-0000](https://make.fun/badge/best-open-world-game-20261224-0000.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+[![rank](https://make.fun/badge/best-open-world-game-20261224-0000/Rizkiarr/ojek-nusantara/rank.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+[![reward](https://make.fun/badge/best-open-world-game-20261224-0000/Rizkiarr/ojek-nusantara/reward.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
 
 **Antar kotanya Yogyakarta.** Seorang driver ojek mengantar 6 pesanan keliling
 satu kota yang padat — 5 distrik bernama, 8 landmark, naik motor **dan** jalan
 kaki, dengan peta, rute GPS kuning, dan arloji yang berjalan pagi sampai sore.
+
+Entered on [make.fun](https://make.fun/bounty/best-open-world-game-20261224-0000) — "Make the best open world game" bounty, $175 in USDC.
+
+![OJEK NUSANTARA](screenshots/1-cover.jpg)
+
+## Run it
+
+```sh
+node serve.ts
+# buka http://localhost:8080 di desktop Chrome
+```
 
 ## Cara main
 
